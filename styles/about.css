@@ -1,0 +1,631 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #29272d;
+    background: #f3eee7;
+}
+section {
+    scroll-margin-top: 80px;
+}
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(38, 35, 43, 0.97);
+    border-bottom: 1px solid #45404d;
+    z-index: 1000;
+}
+.navbar {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #f5efe7;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: #e8e1d8;
+    font-weight: 500;
+    padding: 24px 0;
+    transition: 0.3s;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 16px;
+    width: 0;
+    height: 2px;
+    background: #9181bd;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b9abd8;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================
+   COMMON SECTIONS
+========================= */
+
+.section {
+    min-height: 80vh;
+    padding: 100px 10%;
+}
+
+.section-title {
+    text-align: center;
+
+    font-size: 38px;
+    margin-bottom: 55px;
+
+    color: #29272d;
+}
+
+.section-title::after {
+    content: "";
+
+    display: block;
+
+    width: 45px;
+    height: 3px;
+
+    background: #75649e;
+
+    margin: 12px auto 0;
+
+    border-radius: 5px;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    background: #f3eee7;
+}
+
+.about-label {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #75649e;
+    margin-bottom: 18px;
+}
+
+
+/* Main heading */
+
+.about-heading {
+    max-width: 650px;
+    font-size: 38px;
+    line-height: 1.3;
+    color: #29272d;
+    margin-bottom: 25px;
+}
+
+.about-intro {
+    max-width: 650px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #625d62;
+    margin-bottom: 35px;
+}
+
+
+/* Internship */
+
+.internship-box {
+    max-width: 650px;
+
+    padding: 25px;
+
+    background: #e9e2ec;
+
+    border-left: 4px solid #75649e;
+
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.internship-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(55, 45, 65, 0.10);
+}
+
+.internship-box span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #75649e;
+}
+
+.internship-box h4 {
+    margin: 10px 0;
+
+    font-size: 21px;
+
+    color: #29272d;
+}
+
+.internship-box p {
+    margin: 0;
+
+    line-height: 1.7;
+
+    color: #625d62;
+}
+
+
+/* =========================
+   EDUCATION ACCORDION
+========================= */
+
+.education-wrapper {
+    background: #e8e1ed;
+
+    padding: 28px;
+
+    border: 1px solid #d3c8d9;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(55, 45, 65, 0.08);
+}
+
+
+/* Remove Bootstrap default borders */
+
+.education-wrapper .accordion {
+    --bs-accordion-border-color: transparent;
+    --bs-accordion-bg: transparent;
+}
+
+.education-wrapper .accordion-item {
+    background: transparent;
+
+    border: none;
+
+    border-bottom: 1px solid #d2c7d8;
+}
+
+.education-wrapper .accordion-item:last-child {
+    border-bottom: none;
+}
+
+
+/* Accordion button */
+
+.education-wrapper .accordion-button {
+    background: transparent;
+
+    color: #29272d;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    padding: 20px 5px;
+
+    box-shadow: none;
+}
+
+
+/* Purple number */
+
+.education-number {
+    color: #75649e;
+
+    font-size: 12px;
+
+    margin-right: 18px;
+
+    min-width: 22px;
+}
+
+
+/* Remove Bootstrap blue focus */
+
+.education-wrapper .accordion-button:focus {
+    box-shadow: none;
+}
+
+
+/* When opened */
+
+.education-wrapper .accordion-button:not(.collapsed) {
+    background: transparent;
+
+    color: #75649e;
+
+    box-shadow: none;
+}
+
+
+/* Accordion arrow */
+
+.education-wrapper .accordion-button::after {
+    background-size: 14px;
+
+    opacity: 0.6;
+}
+
+
+/* Accordion content */
+
+.education-wrapper .accordion-body {
+    padding: 0 5px 22px 45px;
+
+    color: #625d62;
+
+    line-height: 1.7;
+}
+
+.education-wrapper .accordion-body strong {
+    display: block;
+
+    color: #29272d;
+
+    font-size: 15px;
+
+    margin-bottom: 5px;
+}
+
+.education-wrapper .accordion-body p {
+    margin: 0;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESUME BUTTON
+========================= */
+
+.resume-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px 20px;
+
+    background: #75649e;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.resume-btn:hover {
+    background: #29272d;
+    color: white;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 22px rgba(80, 65, 105, 0.20);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+
+    .about-heading {
+        font-size: 32px;
+    }
+
+    .education-wrapper {
+        margin-top: 10px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .navbar {
+        height: auto;
+
+        padding: 18px 5%;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 10px;
+
+        font-size: 13px;
+    }
+
+    .nav-links a {
+        padding: 5px 0;
+    }
+
+    .nav-links a::after {
+        bottom: 0;
+    }
+
+    .about-heading {
+        font-size: 28px;
+    }
+
+    .about-intro {
+        font-size: 16px;
+    }
+    .education-wrapper {
+        padding: 22px;
+    }
+}
+html {
+    height: auto !important;
+    min-height: 100%;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+body {
+    height: auto !important;
+    min-height: 100vh;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+/* =================================
+   COMMON NAVBAR - ALL PAGES
+================================= */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(38, 35, 43, 0.97);
+    border-bottom: 1px solid #45404d;
+    z-index: 1000;
+}
+
+header .portfolio-nav {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0 5% 0 8%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #f5efe7;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 36px;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: #e8e1d8;
+    font-weight: 500;
+    padding: 24px 0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b9abd8;
+}
+
+.theme-toggle {
+    margin-left: 28px;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #b9abd8;
+    background: transparent;
+    color: #e8e1d8;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    background: #75649e;
+    color: white;
+}
+
+/* =================================
+   COMMON LIGHT THEME
+================================= */
+
+body {
+    --background: #f3eee7;
+    --navbar: rgba(38, 35, 43, 0.97);
+    --heading: #29272d;
+    --paragraph: #625d62;
+    --accent: #75649e;
+
+    background: var(--background);
+    color: var(--heading);
+    transition: background 0.3s, color 0.3s;
+}
+
+/* =================================
+   COMMON DARK THEME
+================================= */
+
+body.dark-mode {
+    --background: #191820;
+    --navbar: #26232b;
+    --heading: #f5efe7;
+    --paragraph: #d0c8d4;
+    --accent: #b9abd8;
+}
+
+body.dark-mode {
+    background: var(--background);
+    color: var(--heading);
+}
+
+body.dark-mode header {
+    background: var(--navbar);
+}
+
+body.dark-mode .theme-toggle {
+    color: #f5efe7;
+    border-color: #b9abd8;
+}
+
+/* =================================
+   RESPONSIVE NAVBAR
+================================= */
+
+@media (max-width: 700px) {
+    header .portfolio-nav {
+        padding: 0 5%;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .theme-toggle {
+        margin-left: 5px;
+    }
+}
+
+@media (max-width: 500px) {
+    header .portfolio-nav {
+        height: auto;
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .nav-links a {
+        padding: 5px 0;
+    }
+}
+/* =========================
+   ABOUT PAGE - DARK MODE
+========================= */
+
+body.dark-mode {
+    background: #191820;
+    color: #f5efe7;
+}
+
+body.dark-mode .about-section {
+    background: #191820;
+}
+
+body.dark-mode .section-title,
+body.dark-mode .about-heading,
+body.dark-mode .internship-box h4,
+body.dark-mode .education-wrapper .accordion-button,
+body.dark-mode .education-wrapper .accordion-body strong {
+    color: #f5efe7;
+}
+
+body.dark-mode .about-intro,
+body.dark-mode .internship-box p,
+body.dark-mode .education-wrapper .accordion-body {
+    color: #d0c8d4;
+}
+
+body.dark-mode .about-label,
+body.dark-mode .internship-box span,
+body.dark-mode .education-number {
+    color: #b9abd8;
+}
+
+body.dark-mode .section-title::after {
+    background: #b9abd8;
+}
+
+/* Internship box */
+body.dark-mode .internship-box {
+    background: #292533;
+    border-left-color: #b9abd8;
+}
+
+/* Education box */
+body.dark-mode .education-wrapper {
+    background: #292533;
+    border-color: #45404d;
+}
+
+body.dark-mode .education-wrapper .accordion-item {
+    border-bottom-color: #45404d;
+}
+
+body.dark-mode .education-wrapper .accordion-button:not(.collapsed) {
+    color: #b9abd8;
+}
+
+body.dark-mode .education-wrapper .accordion-button::after {
+    filter: invert(1);
+}
+
+/* Resume button */
+body.dark-mode .resume-btn {
+    background: #75649e;
+    color: white;
+}
+
+body.dark-mode .resume-btn:hover {
+    background: #b9abd8;
+    color: #191820;
+}

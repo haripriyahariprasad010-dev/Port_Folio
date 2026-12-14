@@ -1,0 +1,544 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f0e8;
+    color: #2d2633;
+}
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    padding: 0;
+    background: rgba(38, 35, 43, 0.97);
+    border-bottom: 1px solid #45404d;
+    z-index: 1000;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+nav {
+    display: flex;
+    gap: 30px;
+}
+nav a {
+    text-decoration: none;
+    color: #2d2633;
+    font-size: 16px;
+    transition: 0.3s;
+}
+nav a:hover,
+nav a.active {
+    color: #75649e;
+}
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-section {
+    min-height: 90vh;
+    padding: 110px 8% 70px;
+}
+/* =========================
+   SKILLS HEADER
+========================= */
+
+.skills-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+.skills-header span {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #75649e;
+}
+.skills-header h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+.skills-header p {
+    font-size: 16px;
+    color: #666;
+}
+/* =========================
+   SKILLS CONTAINER
+========================= */
+
+.skills-container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 40px;
+
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+
+/* =========================
+   SKILL CARD
+========================= */
+
+.skill-card {
+    text-align: center;
+}
+
+
+/* =========================
+   CIRCLE
+========================= */
+
+.circle {
+    width: 190px;
+    height: 190px;
+
+    border-radius: 50%;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    --progress: 0deg;
+
+    background: conic-gradient(
+        #75649e var(--progress),
+        #ddd5df var(--progress)
+    );
+
+    animation: fillCircle 1.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+
+/* =========================
+   EACH CIRCLE
+========================= */
+
+.html {
+    --final: 324deg;
+    animation-delay: 0s;
+}
+
+.css {
+    --final: 306deg;
+    animation-delay: 1.5s;
+}
+
+.javascript {
+    --final: 324deg;
+    animation-delay: 3s;
+}
+
+.web {
+    --final: 320.4deg;
+    animation-delay: 4.5s;
+}
+
+
+@property --progress {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+
+/* CIRCLE */
+
+.circle {
+    width: 190px;
+    height: 190px;
+
+    border-radius: 50%;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    --progress: 0deg;
+
+    background: conic-gradient(
+        #75649e var(--progress),
+        #ddd5df var(--progress)
+    );
+
+    animation: fillCircle 0.6s ease-out forwards;
+}
+
+
+/* HTML - 90% */
+
+.html {
+    --final: 324deg;
+    animation-delay: 0s;
+}
+
+
+/* CSS - 85% */
+
+.css {
+    --final: 306deg;
+    animation-delay: 0.65s;
+}
+
+
+/* JavaScript - 90% */
+
+.javascript {
+    --final: 324deg;
+    animation-delay: 1.3s;
+}
+
+
+/* Web Development - 89% */
+
+.web {
+    --final: 320.4deg;
+    animation-delay: 1.95s;
+}
+
+
+/* SMOOTH FILL */
+
+@keyframes fillCircle {
+
+    from {
+        --progress: 0deg;
+    }
+
+    to {
+        --progress: var(--final);
+    }
+
+}
+
+/* =========================
+   INNER CIRCLE
+========================= */
+
+.circle-inner {
+    width: 145px;
+    height: 145px;
+
+    border-radius: 50%;
+
+    background: #f5f0e8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-inner span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #75649e;
+}
+
+/* =========================
+   INNER CIRCLE
+========================= */
+
+.circle-inner {
+
+    width: 145px;
+    height: 145px;
+
+    border-radius: 50%;
+
+    background: #f5f0e8;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.circle-inner span {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #75649e;
+}
+
+
+/* =========================
+   SKILL TEXT
+========================= */
+
+.skill-card h2 {
+
+    font-size: 21px;
+
+    margin-bottom: 8px;
+}
+
+
+.skill-card p {
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .skills-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    header {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+    }
+
+
+    nav {
+
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .skills-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .skills-header h1 {
+
+        font-size: 35px;
+
+    }
+}
+
+/* =================================
+   COMMON NAVBAR - ALL PAGES
+================================= */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(38, 35, 43, 0.97);
+    border-bottom: 1px solid #45404d;
+    z-index: 1000;
+}
+
+header .portfolio-nav {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0 5% 0 8%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #f5efe7;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 36px;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: #e8e1d8;
+    font-weight: 500;
+    padding: 24px 0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b9abd8;
+}
+
+.theme-toggle {
+    margin-left: 28px;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #b9abd8;
+    background: transparent;
+    color: #e8e1d8;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    background: #75649e;
+    color: white;
+}
+
+/* =================================
+   COMMON LIGHT THEME
+================================= */
+
+body {
+    --background: #f3eee7;
+    --navbar: rgba(38, 35, 43, 0.97);
+    --heading: #29272d;
+    --paragraph: #625d62;
+    --accent: #75649e;
+
+    background: var(--background);
+    color: var(--heading);
+    transition: background 0.3s, color 0.3s;
+}
+
+/* =================================
+   COMMON DARK THEME
+================================= */
+
+body.dark-mode {
+    --background: #191820;
+    --navbar: #26232b;
+    --heading: #f5efe7;
+    --paragraph: #d0c8d4;
+    --accent: #b9abd8;
+}
+
+body.dark-mode {
+    background: var(--background);
+    color: var(--heading);
+}
+
+body.dark-mode header {
+    background: var(--navbar);
+}
+
+body.dark-mode .theme-toggle {
+    color: #f5efe7;
+    border-color: #b9abd8;
+}
+
+/* =================================
+   RESPONSIVE NAVBAR
+================================= */
+
+@media (max-width: 700px) {
+    header .portfolio-nav {
+        padding: 0 5%;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .theme-toggle {
+        margin-left: 5px;
+    }
+}
+
+@media (max-width: 500px) {
+    header .portfolio-nav {
+        height: auto;
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .nav-links a {
+        padding: 5px 0;
+    }
+}
+/* =========================
+   SKILLS PAGE - DARK MODE
+========================= */
+
+body.dark-mode {
+    background: #191820;
+    color: #f5efe7;
+}
+
+body.dark-mode .skills-section {
+    background: #191820;
+}
+
+body.dark-mode .skills-header h1,
+body.dark-mode .skill-card h2 {
+    color: #f5efe7;
+}
+
+body.dark-mode .skills-header p,
+body.dark-mode .skill-card p {
+    color: #d0c8d4;
+}
+
+/* Circle colours */
+body.dark-mode .circle {
+    background: conic-gradient(
+        #b9abd8 var(--progress),
+        #393342 var(--progress)
+    );
+}
+
+/* Inner circle */
+body.dark-mode .circle-inner {
+    background: #24212c;
+}
+
+body.dark-mode .circle-inner span {
+    color: #b9abd8;
+}
+
+body.dark-mode .skills-header span {
+    color: #b9abd8;
+}

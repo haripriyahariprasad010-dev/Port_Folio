@@ -1,0 +1,489 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #29272d;
+    background: #f3eee7;
+}
+section {
+    scroll-margin-top: 80px;
+}
+/* NAVIGATION */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(38, 35, 43, 0.97);
+    border-bottom: 1px solid #45404d;
+    z-index: 1000;
+}
+.navbar {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #f5efe7;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: #e8e1d8;
+    font-weight: 500;
+    padding: 24px 0;
+    transition: 0.3s;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 16px;
+    width: 0;
+    height: 2px;
+    background: #9181bd;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b9abd8;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* COMMON SECTIONS */
+
+.section {
+    min-height: 80vh;
+    padding: 100px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 55px;
+    color: #29272d;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: #75649e;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+
+/* CONTACT */
+
+.contact-section {
+    background: #f3eee7;
+}
+
+.contact-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact-label {
+    display: block;
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #75649e;
+    margin-bottom: 18px;
+}
+
+.contact-caption {
+    max-width: 650px;
+    margin: -25px auto 50px;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #625d62;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    background: #e9e2ec;
+    border: 1px solid #d3c8d9;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #29272d;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(55, 45, 65, 0.10);
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #75649e;
+    color: white;
+    border-radius: 50%;
+    font-size: 19px;
+}
+
+.contact-text {
+    flex: 1;
+}
+
+.contact-text span {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #75649e;
+}
+
+.contact-text h3 {
+    margin: 7px 0;
+    font-size: 20px;
+    color: #29272d;
+}
+
+.contact-text p {
+    margin: 0;
+    font-size: 14px;
+    color: #625d62;
+}
+
+.contact-arrow {
+    color: #75649e;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover .contact-arrow {
+    transform: translate(4px, -4px);
+}
+
+.location-card {
+    cursor: default;
+}
+
+
+/* CONTACT BOTTOM */
+
+.contact-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 55px;
+}
+
+.contact-bottom span {
+    width: 25px;
+    height: 1px;
+    background: #75649e;
+}
+
+.contact-bottom p {
+    margin: 0;
+    color: #625d62;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1f1c23;
+    color: #cfc7d0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .navbar {
+        height: auto;
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .nav-links a {
+        padding: 5px 0;
+    }
+
+    .nav-links a::after {
+        bottom: 0;
+    }
+
+    .section {
+        padding: 80px 7%;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+
+}
+
+/* =================================
+   COMMON NAVBAR - ALL PAGES
+================================= */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(38, 35, 43, 0.97);
+    border-bottom: 1px solid #45404d;
+    z-index: 1000;
+}
+
+header .portfolio-nav {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0 5% 0 8%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #f5efe7;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 36px;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: #e8e1d8;
+    font-weight: 500;
+    padding: 24px 0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b9abd8;
+}
+
+.theme-toggle {
+    margin-left: 28px;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #b9abd8;
+    background: transparent;
+    color: #e8e1d8;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    background: #75649e;
+    color: white;
+}
+
+/* =================================
+   COMMON LIGHT THEME
+================================= */
+
+body {
+    --background: #f3eee7;
+    --navbar: rgba(38, 35, 43, 0.97);
+    --heading: #29272d;
+    --paragraph: #625d62;
+    --accent: #75649e;
+
+    background: var(--background);
+    color: var(--heading);
+    transition: background 0.3s, color 0.3s;
+}
+
+/* =================================
+   COMMON DARK THEME
+================================= */
+
+body.dark-mode {
+    --background: #191820;
+    --navbar: #26232b;
+    --heading: #f5efe7;
+    --paragraph: #d0c8d4;
+    --accent: #b9abd8;
+}
+
+body.dark-mode {
+    background: var(--background);
+    color: var(--heading);
+}
+
+body.dark-mode header {
+    background: var(--navbar);
+}
+
+body.dark-mode .theme-toggle {
+    color: #f5efe7;
+    border-color: #b9abd8;
+}
+
+/* =================================
+   RESPONSIVE NAVBAR
+================================= */
+
+@media (max-width: 700px) {
+    header .portfolio-nav {
+        padding: 0 5%;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .theme-toggle {
+        margin-left: 5px;
+    }
+}
+
+@media (max-width: 500px) {
+    header .portfolio-nav {
+        height: auto;
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .nav-links a {
+        padding: 5px 0;
+    }
+}
+/* =========================
+   CONTACT PAGE - DARK MODE
+========================= */
+
+body.dark-mode {
+    background: #191820;
+    color: #f5efe7;
+}
+
+body.dark-mode .contact-section {
+    background: #191820;
+}
+
+body.dark-mode .section-title,
+body.dark-mode .contact-text h3 {
+    color: #f5efe7;
+}
+
+body.dark-mode .contact-caption,
+body.dark-mode .contact-text p,
+body.dark-mode .contact-bottom p {
+    color: #d0c8d4;
+}
+
+body.dark-mode .contact-label,
+body.dark-mode .contact-text span,
+body.dark-mode .contact-arrow {
+    color: #b9abd8;
+}
+
+body.dark-mode .section-title::after,
+body.dark-mode .contact-bottom span {
+    background: #b9abd8;
+}
+
+body.dark-mode .contact-card {
+    background: #292533;
+    border-color: #45404d;
+    color: #f5efe7;
+}
+
+body.dark-mode .contact-icon {
+    background: #75649e;
+    color: white;
+}
+
+body.dark-mode footer {
+    background: #111016;
+    color: #d0c8d4;
+}
